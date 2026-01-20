@@ -1,0 +1,370 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <com.google.android.material.bottomnavigation.BottomNavigationView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="0dp">
+
+            <androidx.appcompat.widget.Toolbar
+                android:id="@+id/toolbar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="bottom"
+                android:background="?attr/colorPrimary"
+                android:minHeight="?attr/actionBarSize"
+                android:theme="?attr/actionBarTheme" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="bottom"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/deck1BTN"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Deck 1" />
+
+                <Button
+                    android:id="@+id/deck2BTN"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Deck 2" />
+
+                <Button
+                    android:id="@+id/deck3BTN"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Deck 3" />
+            </LinearLayout>
+
+        </com.google.android.material.bottomnavigation.BottomNavigationView>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/textView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="TextView" />
+
+            <ImageView
+                android:id="@+id/imageView2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                app:srcCompat="@android:drawable/ic_delete" />
+        </LinearLayout>
+
+        <TableLayout
+            android:layout_width="match_parent"
+            android:layout_height="688dp">
+
+            <TableRow
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/card_height" >
+
+                <ImageView
+                    android:id="@+id/imageView17"
+                    android:layout_width="@dimen/card_width"
+                    android:layout_height="@dimen/card_height"
+                    tools:srcCompat="@tools:sample/avatars" />
+
+                <ImageView
+                    android:id="@+id/imageView18"
+                    android:layout_width="@dimen/card_width"
+                    android:layout_height="@dimen/card_height"
+                    tools:srcCompat="@tools:sample/avatars" />
+
+                <ImageView
+                    android:id="@+id/imageView19"
+                    android:layout_width="@dimen/card_width"
+                    android:layout_height="@dimen/card_height"
+                    tools:srcCompat="@tools:sample/avatars" />
+
+                <ImageView
+                    android:id="@+id/imageView20"
+                    android:layout_width="@dimen/card_width"
+                    android:layout_height="@dimen/card_height"
+                    tools:srcCompat="@tools:sample/avatars" />
+
+                <ImageView
+                    android:id="@+id/imageView21"
+                    android:layout_width="@dimen/card_width"
+                    android:layout_height="@dimen/card_height"
+                    tools:srcCompat="@tools:sample/avatars" />
+
+                <ImageView
+                    android:id="@+id/imageView22"
+                    android:layout_width="@dimen/card_width"
+                    android:layout_height="@dimen/card_height"
+                    tools:srcCompat="@tools:sample/avatars" />
+
+                <ImageView
+                    android:id="@+id/imageView23"
+                    android:layout_width="@dimen/card_width"
+                    android:layout_height="@dimen/card_height"
+                    tools:srcCompat="@tools:sample/avatars" />
+
+            </TableRow>
+
+            <TableRow
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/check_height" >
+
+                <CheckBox
+                    android:id="@+id/checkBox15"
+                    android:layout_width="@dimen/check_width"
+                    android:layout_height="@dimen/check_height"
+                    android:text="" />
+
+                <CheckBox
+                    android:id="@+id/checkBox16"
+                    android:layout_width="@dimen/check_width"
+                    android:layout_height="@dimen/check_height"
+                    android:text="" />
+
+                <CheckBox
+                    android:id="@+id/checkBox17"
+                    android:layout_width="@dimen/check_width"
+                    android:layout_height="@dimen/check_height"
+                    android:text="" />
+
+                <CheckBox
+                    android:id="@+id/checkBox18"
+                    android:layout_width="@dimen/check_width"
+                    android:layout_height="@dimen/check_height"
+                    android:text="" />
+
+                <CheckBox
+                    android:id="@+id/checkBox19"
+                    android:layout_width="@dimen/check_width"
+                    android:layout_height="@dimen/check_height"
+                    android:text="" />
+
+                <CheckBox
+                    android:id="@+id/checkBox20"
+                    android:layout_width="@dimen/check_width"
+                    android:layout_height="@dimen/check_height"
+                    android:text="" />
+
+                <CheckBox
+                    android:id="@+id/checkBox21"
+                    android:layout_width="@dimen/check_width"
+                    android:layout_height="@dimen/check_height"
+                    android:text="" />
+
+            </TableRow>
+
+            <TableRow
+                android:layout_width="match_parent"
+                android:layout_height="match_parent" >
+
+                <ImageView
+                    android:id="@+id/imageView30"
+                    android:layout_width="@dimen/card_width"
+                    android:layout_height="@dimen/card_height"
+                    tools:srcCompat="@tools:sample/avatars" />
+
+                <ImageView
+                    android:id="@+id/imageView24"
+                    android:layout_width="@dimen/card_width"
+                    android:layout_height="@dimen/card_height"
+                    tools:srcCompat="@tools:sample/avatars" />
+
+                <ImageView
+                    android:id="@+id/imageView25"
+                    android:layout_width="@dimen/card_width"
+                    android:layout_height="@dimen/card_height"
+                    tools:srcCompat="@tools:sample/avatars" />
+                <ImageView
+                    android:id="@+id/imageView26"
+                    android:layout_width="@dimen/card_width"
+                    android:layout_height="@dimen/card_height"
+                    tools:srcCompat="@tools:sample/avatars" />
+                <ImageView
+                    android:id="@+id/imageView27"
+                    android:layout_width="@dimen/card_width"
+                    android:layout_height="@dimen/card_height"
+                    tools:srcCompat="@tools:sample/avatars" />
+                <ImageView
+                    android:id="@+id/imageView28"
+                    android:layout_width="@dimen/card_width"
+                    android:layout_height="@dimen/card_height"
+                    tools:srcCompat="@tools:sample/avatars" />
+                <ImageView
+                    android:id="@+id/imageView29"
+                    android:layout_width="@dimen/card_width"
+                    android:layout_height="@dimen/card_height"
+                    tools:srcCompat="@tools:sample/avatars" />
+
+                <Button
+                    android:id="@+id/removeCardBTN"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Remove From Deck" />
+            </TableRow>
+
+            <TableRow
+                android:layout_width="match_parent"
+                android:layout_height="match_parent" >
+
+            <CheckBox
+                android:id="@+id/checkBox8"
+                android:layout_width="@dimen/check_width"
+                android:layout_height="@dimen/check_height"
+                android:text="" />
+
+            <CheckBox
+                android:id="@+id/checkBox9"
+                android:layout_width="@dimen/check_width"
+                android:layout_height="@dimen/check_height"
+                android:text="" />
+
+            <CheckBox
+                android:id="@+id/checkBox10"
+                android:layout_width="@dimen/check_width"
+                android:layout_height="@dimen/check_height"
+                android:text="" />
+
+            <CheckBox
+                android:id="@+id/checkBox11"
+                android:layout_width="@dimen/check_width"
+                android:layout_height="@dimen/check_height"
+                android:text="" />
+
+            <CheckBox
+                android:id="@+id/checkBox12"
+                android:layout_width="@dimen/check_width"
+                android:layout_height="@dimen/check_height"
+                android:text="" />
+
+            <CheckBox
+                android:id="@+id/checkBox13"
+                android:layout_width="@dimen/check_width"
+                android:layout_height="@dimen/check_height"
+                android:text="" />
+
+            <CheckBox
+                android:id="@+id/checkBox14"
+                android:layout_width="@dimen/check_width"
+                android:layout_height="@dimen/check_height"
+                android:text="" />
+
+            </TableRow>
+
+            <TableRow
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/card_height" >
+
+                <ImageView
+                    android:id="@+id/imageView3"
+                    android:layout_width="@dimen/card_width"
+                    android:layout_height="@dimen/card_height"
+                    tools:srcCompat="@tools:sample/avatars" />
+
+                <ImageView
+                    android:id="@+id/imageView4"
+                    android:layout_width="@dimen/card_width"
+                    android:layout_height="@dimen/card_height"
+                    tools:srcCompat="@tools:sample/avatars" />
+
+                <ImageView
+                    android:id="@+id/imageView5"
+                    android:layout_width="@dimen/card_width"
+                    android:layout_height="@dimen/card_height"
+                    tools:srcCompat="@tools:sample/avatars" />
+
+                <ImageView
+                    android:id="@+id/imageView6"
+                    android:layout_width="@dimen/card_width"
+                    android:layout_height="@dimen/card_height"
+                    tools:srcCompat="@tools:sample/avatars" />
+
+                <ImageView
+                    android:id="@+id/imageView7"
+                    android:layout_width="@dimen/card_width"
+                    android:layout_height="@dimen/card_height"
+                    tools:srcCompat="@tools:sample/avatars" />
+
+                <ImageView
+                    android:id="@+id/imageView8"
+                    android:layout_width="@dimen/card_width"
+                    android:layout_height="@dimen/card_height"
+                    tools:srcCompat="@tools:sample/avatars" />
+
+                <ImageView
+                    android:id="@+id/imageView16"
+                    android:layout_width="@dimen/card_width"
+                    android:layout_height="@dimen/card_height"
+                    tools:srcCompat="@tools:sample/avatars" />
+
+            </TableRow>
+
+            <TableRow
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/check_height" >
+
+                <CheckBox
+                    android:id="@+id/checkBox"
+                    android:layout_width="@dimen/check_width"
+                    android:layout_height="@dimen/check_height"
+                    android:text="" />
+
+                <CheckBox
+                    android:id="@+id/checkBox2"
+                    android:layout_width="@dimen/check_width"
+                    android:layout_height="@dimen/check_height"
+                    android:text="" />
+
+                <CheckBox
+                    android:id="@+id/checkBox3"
+                    android:layout_width="@dimen/check_width"
+                    android:layout_height="@dimen/check_height"
+                    android:text="" />
+
+                <CheckBox
+                    android:id="@+id/checkBox4"
+                    android:layout_width="@dimen/check_width"
+                    android:layout_height="@dimen/check_height"
+                    android:text="" />
+
+                <CheckBox
+                    android:id="@+id/checkBox5"
+                    android:layout_width="@dimen/check_width"
+                    android:layout_height="@dimen/check_height"
+                    android:text="" />
+
+                <CheckBox
+                    android:id="@+id/checkBox6"
+                    android:layout_width="@dimen/check_width"
+                    android:layout_height="@dimen/check_height"
+                    android:text="" />
+
+                <CheckBox
+                    android:id="@+id/checkBox7"
+                    android:layout_width="@dimen/check_width"
+                    android:layout_height="@dimen/check_height"
+                    android:text="" />
+
+            </TableRow>
+        </TableLayout>
+
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

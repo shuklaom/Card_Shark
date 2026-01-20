@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context="com.cardshark.view.menu.MainMenuActivity" >
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <Button
+            android:id="@+id/settingsBTN"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Settings" />
+
+        <Button
+            android:id="@+id/profileBTN"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Profile" />
+
+        <TextView
+            android:id="@+id/MainMenuTXT"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Main Menu" />
+
+        <Button
+            android:id="@+id/casualModeBTN"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Casual" />
+
+        <Button
+            android:id="@+id/rankedModeBTN"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ranked" />
+
+        <Button
+            android:id="@+id/tournamentModeBTN"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tournament" />
+
+        <Button
+            android:id="@+id/editDeckBTN"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Edit Deck" />
+
+        <Button
+            android:id="@+id/leaderboardBTN"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Leaderboard" />
+
+        <Button
+            android:id="@+id/chatBTN"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Chat" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,10 @@
+com.cardshark
+com.cardshark.control
+com.cardshark.control.user
+com.cardshark.model
+com.cardshark.model.cardsystem
+com.cardshark.model.user
+com.cardshark.view
+com.cardshark.view.deck
+com.cardshark.view.menu
+com.cardshark.view.user

@@ -1,0 +1,66 @@
+# Example  .gitlab-ci.yml file
+stages:
+  - mavenbuild
+  - maventest
+  - autoDeploy
+  - androidtry
+  - androidtest
+
+maven-build:   #this is a JOB
+  stage: mavenbuild
+  tags:
+    - springboot					# this is LINK to the shell runner on the remote-server 
+  script:
+    - cd Backend					#change directory to where you have your springboot application
+    - mvn clean package
+
+maven-test:
+  stage: maventest
+  tags:
+    - springboot
+  script:
+    - cd Backend
+    - mvn test
+  artifacts:
+    paths:
+      - Backend/target/*.jar
+
+autoDeploy:
+  stage: autoDeploy
+  tags:
+   - springboot
+  script:
+   - cd Backend
+   - mvn package
+   - sudo systemctl stop system-web-demo
+   - sudo mv target/*.jar /target/web-demo.jar
+   - sudo systemctl start system-web-demo
+
+
+android-build: #this is another job
+  image:  gjandres/android-ci:latest      		# this is a directive to DOCKER
+  stage: androidtry
+  tags:
+   - android         					#this is LINK to the docker runner on the remote-server        
+  before_script:
+    - export GRADLE_USER_HOME=`pwd`/.gradle
+    - chmod +x ./Frontend/gradlew			#change directory to where you have ‘gradlew’ in your android directory
+  script:
+    - cd Frontend					#change directory to where you have your android application
+    - ./gradlew assemble
+  
+  artifacts:
+    paths:
+    - Android_test/app/build/outputs/
+
+android-test:
+  image: gjandres/android-ci:latest
+  stage: androidtest
+  before_script:
+    - export GRADLE_USER_HOME=`pwd`/.gradle
+    - chmod +x ./Frontend/gradlew
+  tags:
+   - android
+  script:
+    - cd Frontend
+    - ./gradlew test

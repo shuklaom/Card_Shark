@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/player1TV"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="" />
+
+        <TextView
+            android:id="@+id/player2TV"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="" />
+
+        <TextView
+            android:id="@+id/statusTV"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="" />
+
+        <Button
+            android:id="@+id/lobbyEditDeckBTN"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Edit Deck" />
+
+        <Button
+            android:id="@+id/lobbyExitLobbyBTN"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Exit Lobby" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

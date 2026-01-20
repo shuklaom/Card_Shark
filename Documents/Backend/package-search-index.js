@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"main.java.com.cardshark"},{"l":"main.java.com.cardshark.controller"},{"l":"main.java.com.cardshark.inventory.card"},{"l":"main.java.com.cardshark.inventory.playerdeck"},{"l":"main.java.com.cardshark.repository"},{"l":"main.java.com.cardshark.user"}];updateSearchResults();

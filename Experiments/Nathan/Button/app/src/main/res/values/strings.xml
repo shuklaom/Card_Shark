@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">button</string>
+    <string name="button_string">This is a button</string>
+</resources>
